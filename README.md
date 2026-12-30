@@ -117,11 +117,11 @@ carries a timeline ledger and the entry template in a comment at the top.
 
 | Part | State |
 |---|---|
-| Part One, The Life | **scaffolded.** 9 chapters, childhood to now, mostly gaps waiting on you |
+| Part One, The Life | **scaffolded.** 14 chapters, childhood to now, many gaps waiting on you |
 | Part Two, The Lessons | **written.** 9 chapters, built from 42 sayings collected from 13 people |
-| The Sayings (appendix) | all 42, unedited, in the order they were written down |
+| The Sayings (appendix) | all 42, unedited, in the order they were written down, plus 11 later lines |
 | Part Three, The Open Ending | designed, not built. Interactive, LLM behind it |
-| The Workshop (`draft.html` only) | 4 stories, 5 candidate sayings, a people roster, the sources |
+| The Workshop (`draft.html` only) | private drafts, stories, candidate sayings, a people roster, the sources |
 
 Part Two is written because the sayings were already written down. Part One
 is a skeleton with real bones and no flesh: the chapters are named and placed

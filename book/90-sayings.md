@@ -97,3 +97,21 @@ is the source.
 *Everyone can read some motivational quotes and boost dopamine for a short
 period. But when you extract lessons from conversations with real people, it
 hits different.*
+
+### M.Q., later lines
+
+Not part of the source above. These came after the nine chapters were written,
+from a Notion page of 2023 and from messages to myself in 2026. The spelling is
+fixed and some are translated. Nothing else is changed.
+
+- Do everything with optimism. Be happy. (2023)
+- Do not blame anyone, you are responsible for yourself. (2023)
+- Always stay a good, respectful, responsible person no matter what. (2023)
+- Stop trying to be understood. (2026)
+- If you do not believe in yourself, then how should others believe? (2026)
+- Your background is less important than what you want. (2026)
+- Show, do not tell. (2026)
+- I am not better than you, but nobody is better than me. (2026)
+- Live in the moment. (2026)
+- Do not force yourself. Come to love doing what interests you. (2026)
+- From an empty cup you cannot pour anything for anyone. (2026)

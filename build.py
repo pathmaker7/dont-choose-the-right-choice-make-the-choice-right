@@ -212,6 +212,24 @@ def render(md):
     return section_class, "\n".join(out)
 
 
+# ---------------------------------------------------------------- names
+
+
+def check_names(text):
+    """Stop the build if a name from inspiration/never.txt reached a page.
+
+    The list lives in the workshop because this file is public.
+    """
+    path = INSPIRATION / "never.txt"
+    if not path.exists():
+        return
+    for rule in path.read_text(encoding="utf-8").splitlines():
+        if rule.strip() and not rule.startswith("#"):
+            hit = re.search(rule, text, re.I)
+            if hit:
+                raise SystemExit("build stopped: a private name is in the text: " + hit.group(0))
+
+
 # ---------------------------------------------------------------- build
 
 
@@ -237,6 +255,7 @@ def collect(paths):
 
 
 def write(target, sections, template):
+    check_names("\n".join(sections))
     target.write_text(
         template.replace("<!--BOOK-->", "\n\n".join(sections)), encoding="utf-8"
     )

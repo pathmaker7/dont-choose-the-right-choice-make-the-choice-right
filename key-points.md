@@ -21,6 +21,7 @@
     2019     ninth grade. The birthday
     2021     Sh. and J., learn English
     2022     coming to UCA
+    2023     the two Notion lists: 100 goals, and What I have understood
     2022-24  Russia, the supermarket. Three summers
     2022-24  L.A., met in Russia, in one of those summers
     2024     I. Egoistic on purpose
@@ -28,6 +29,7 @@
     2025     сапожник без сапог. The cobbler with no boots
     2026     Inkubasia. J., I. and F.
     2026     OmniLadders
+    2026     Messages to myself, October to December
 
   The grades are worked out, not told: eleven years of school ending in the
   year you started UCA puts eighth grade at 2018 to 2019 and ninth at 2019 to
@@ -149,6 +151,46 @@ There is very rarely a correct door. There is the door you walk through and
 then spend years making correct. ⟨Say here whether you had this before you
 came or only worked it out afterwards, because those are two different
 chapters.⟩
+
+## A Hundred Goals
+
+### 2023
+
+In February of my first year at UCA I opened a page in Notion and called it
+*100 goals of my life*. It never reached a hundred. It has a first job on it, a
+business, a stadium, a garden with free fruit, a trip to space, and *becoming
+SEO of a company*, because I did not yet know how CEO was spelled and wanted to
+be one anyway.
+
+*Write a book* is on it too, in the middle of a long sentence, somewhere
+between buying a house and building a garden.
+
+In October I made a second list. That one was not about what I wanted.
+
+> What I have understood!
+>
+> Necessary things to do not forget.
+> — M.Q., 2023
+
+Do everything with optimism. Do not blame anyone, you are responsible for
+yourself. Try, fail, learn, and try again. Always stay a good, respectful,
+responsible person no matter what. There was even a formula: yourself 75
+percent, connections 10, omens 5, university 5, behaviour 4, luck 1.
+
+The last line on it is number ten, and it is one word long. *Be.* I never
+finished the sentence.
+
+At the end of December 2026 I opened both lists again. Some of it made me
+cringe. Then I started counting. The switch to computer science happened. The
+first job happened. A startup happened. And you are holding the line between
+the house and the garden.
+
+**What it taught.** ⟨In your words. My draft, to argue with: the list was
+wrong about the order, the spelling and the size of almost everything, and it
+still worked, because its job was never to be a plan. Its job was to let the
+person who wrote it be recognised later by the person he turned into.⟩
+
+⟨Would you still give luck only one percent?⟩
 
 ## See You Next Year
 
@@ -302,3 +344,43 @@ Building the thing that solves the exact problem your own passport creates.
 middle of it, after it had already been running for a while.⟩
 
 **What it taught.** ⟨⟩
+
+## Messages To Myself
+
+### 2026, October to December
+
+There is a group in my Telegram where I am the only one who writes. It is
+called Todo-List, and most of it is exactly that. But between the links and the
+deadlines, often late at night, there are lines that are not tasks.
+
+> Stop trying to be understood.
+> — M.Q., 1 November, 01:54
+
+> Your family will be happy when you are happy.
+> — M.Q., 6 November, 01:56
+
+> If not now, then when.
+> — M.Q., 8 December, 02:24
+
+> When it is bad, you have to go. That is where the challenge is.
+> — M.Q., 9 December, 22:50
+
+> If you are just doing what you do not like, you will not succeed. Do it with
+> love, and without a goal.
+> — M.Q., 27 December, 18:59
+
+Read in order they argue with each other. Half of them are a coach shouting:
+focus, lock in, no distractions. The other half are somebody quieter saying
+that the shouting is not going to work.
+
+At the end of December I wrote the answer out in full. I used to think that first I
+do everything for others, and then someday it will be my turn. Now I think it
+is the opposite. When I am happy myself I can make far more people happy. You
+cannot pour anything for anyone from an empty cup.
+
+⟨I. told you the same thing in 2024: help yourself first, and only then are you
+any use to anyone else. What did it take to go from hearing it to believing it?⟩
+
+**What it taught.** To live this life for real, and not to wait for some
+perfect moment for it. ⟨These are your own words from 29 December. Keep them,
+or say it better.⟩
