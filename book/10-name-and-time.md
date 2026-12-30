@@ -29,9 +29,13 @@ distorts everything downstream: the job held for safety, the decision
 deferred for another year, the risk not taken at the exact age when risk is
 cheapest.
 
-I am not above this. On five different days in 2025 and 2026 I typed my date of
-birth into Google and asked it how old I am. The last time was the day before
-my birthday. ⟨Why did you ask? A form, or the feeling that time is running?⟩
+I am not above this. On five different days in 2025 and 2026 I typed my date
+of birth into Google and asked it how old I am. The last time was the day
+before my birthday. Sometimes I had simply forgotten the number. But once it
+was half past one in the morning on the last day of the year, and once it was
+a few hours after a Tajik song about how youth passes. Those times I was not
+asking about the number. I was asking how much of it is already gone, and
+what I have done with it.
 
 > Go to sleep with a dream, and wake up with a goal.
 > — L.A.

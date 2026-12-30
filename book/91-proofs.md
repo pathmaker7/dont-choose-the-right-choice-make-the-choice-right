@@ -26,4 +26,5 @@ a copy.
 - The number of videos in every month
 
 **What the proofs do not say.** An account is not an application. A video opened
-is not a video watched. A quiet month shows that I was not there, and not why.
+is not a video watched. A quiet month is only a month without a record, and
+my phone says I was there.

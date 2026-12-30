@@ -232,7 +232,8 @@ Then I put on a talk about a hundred days of rejection. I had one. From April
 to July I opened accounts on twelve job and training sites, and in the summer
 I was in the supermarket.
 
-⟨Which interview it was, who sat across from you, and what they said.⟩
+I do not remember the interview. Not the person, not the task, not what they
+said. What is left of that day is the sentence I typed after it.
 
 ⟨What the second arrival felt like, and the third. Whether he ever said
 anything about having been right.⟩
@@ -290,10 +291,11 @@ true when he said it.⟩
 
 ### 2024
 
-In January I found a video with a hundred programming problems in it and wrote
-under it that I had solved eighteen on the first day and was planning to finish
-all of them in five. Thirteen days later I was back under the same video, saying
-thanks. ⟨Did you finish all hundred? The record does not say.⟩
+In January I found a video with a hundred programming problems in it and
+wrote under it that I had solved eighteen on the first day and was planning
+to finish all of them in five. Thirteen days later I was back under the same
+video, saying thanks. I did finish all hundred. Not in five days. Then I kept
+going, and today it is more than 250.
 
 In September there were two nights in a row. On the first one, between midnight
 and four in the morning, I opened 293 videos. ⟨Do you remember even one of them? Say so here, either way.⟩
@@ -385,16 +387,20 @@ Then it goes like this. June and July of 2025, when the job began: 103 in two
 months. From October to January: 17,863. February and March of 2026: 18. From
 April to August: 21,296. September: 7.
 
-I left twice, and I went back twice. I had already written a chapter about a
-supermarket where I did the same thing.
+It looks like somebody who left twice and came back twice. I nearly wrote it that
+way. Then I checked one more line of the same record. In the quiet months
+of 2026 my phone was still opening YouTube, on many days three or four times. The
+videos had stopped being written down. I had not stopped.
 
-⟨Did you stop on purpose in February and in September 2026? If not, this chapter
-has to say so, or come out. If yes: what did you do, and what brought you back?⟩
+I had turned the history off, so that YouTube would stop choosing for me. It
+stopped remembering. I kept opening it.
 
-Since October it is about fourteen a day.
+On 15 September 2026 I did try. In one minute I opened the welcome page of one
+tool that hides the recommendations and the page of another that blocks sites.
+The app on the phone was opened again that same evening.
 
-**What it taught.** ⟨In your words, and not yet. Fourteen a day for three months
-is a good sign and not a proof. The quiet months before it did not last.⟩
+**What it taught.** ⟨In your words. My draft, to argue with: a number can make you
+look better than you are, and it is easy not to check the ones you like.⟩
 
 ## Inkubasia
 
