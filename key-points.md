@@ -180,6 +180,11 @@ yourself. Try, fail, learn, and try again. Always stay a good, respectful,
 responsible person no matter what. There was even a formula: yourself 75
 percent, connections 10, omens 5, university 5, behaviour 4, luck 1.
 
+Number eight is not mine. It is an old saying, and I still use it.
+
+> Everything will be ok in the end. If it is not ok, it is not the end.
+> — an old saying, number eight on the list
+
 The last line on it is number ten, and it is one word long. *Be.* I never
 finished the sentence.
 

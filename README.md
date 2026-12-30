@@ -18,6 +18,7 @@ beyond the two web fonts.
 | drag a corner | pull it across slowly |
 | `←` `→` | turn a page |
 | `C` | contents |
+| `/` or `Cmd F` | search the whole book, typos allowed |
 | `T` | day or night |
 | `F` | fullscreen |
 | `Home` `End` | the cover, or the last page |
@@ -119,7 +120,7 @@ carries a timeline ledger and the entry template in a comment at the top.
 |---|---|
 | Part One, The Life | **scaffolded.** 16 chapters, childhood to now, many gaps waiting on you |
 | Part Two, The Lessons | **written.** 10 chapters, nine of them built from 42 sayings collected from 13 people |
-| The Sayings (appendix) | all 42, unedited, in the order they were written down, plus 11 later lines |
+| The Sayings (appendix) | all 42, unedited, in the order they were written down, plus 12 later lines |
 | The Proofs (appendix) | links and dates behind the dated lines in Part One |
 | Part Three, The Open Ending | its closing line is chosen, the rest is designed, not built. Interactive, LLM behind it |
 | The Workshop (`draft.html` only) | private drafts, stories, candidate sayings, a people roster, the sources |

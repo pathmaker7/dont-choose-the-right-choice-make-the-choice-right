@@ -378,6 +378,20 @@ body{
   line-height:1.55; text-transform:uppercase; color:var(--ink-soft); font-weight:600;
 }
 #toc .sub{ margin:0 0 20px; font-size:14px; color:var(--ink-soft); font-style:italic }
+#q{
+  display:block; width:100%; box-sizing:border-box; margin:0 0 10px; padding:10px 12px;
+  font-family:var(--sans); font-size:16px; color:var(--ink); background:transparent;
+  border:1px solid var(--accent); border-radius:8px;
+}
+#q::placeholder{ color:var(--ink-soft); opacity:1 }
+#q-note{ margin:0 0 12px; font-family:var(--sans); font-size:12px; line-height:1.45; color:var(--ink-soft) }
+#q-note:empty{ display:none }
+#toc.--searching #toc-list, #toc.--searching #keys{ display:none }
+#toc #q-list .n{ min-width:22px }
+#toc #q-list small{ display:block; font-family:var(--sans); font-size:11px; color:var(--ink-soft); margin-bottom:2px }
+#q-list b{ color:var(--accent); font-weight:600 }
+/* the line a search result opened */
+.page .--hit{ background:rgba(214,150,40,.32); border-radius:3px }
 #toc ol{ list-style:none; margin:0; padding:0 }
 #toc li{ margin:0 }
 #toc button{
@@ -444,6 +458,7 @@ body{
   <!-- everything that is not reading: one cluster -->
   <div class="group">
     <button class="btn" id="tocBtn" aria-haspopup="true">☰ <span class="label">Contents</span></button>
+    <button class="btn" id="findBtn" aria-label="Search the book"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5"/><path d="M10 10l4.5 4.5"/></svg>&nbsp;<span class="label">Search</span></button>
     <button class="btn" id="themeBtn" aria-label="Day or night">◐</button>
     <button class="btn" id="fullBtn" aria-label="Fullscreen">⤢</button>
   </div>
@@ -461,16 +476,20 @@ body{
  </div>
 </footer>
 
-<nav id="toc" aria-hidden="true">
+<nav id="toc" aria-hidden="true" inert>
   <div id="toc-panel">
     <h4>Don’t Choose the Right Choice, Make the Choice Right</h4>
     <p class="sub">Manuchehr Qoriev</p>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the book" aria-label="Search the book">
+    <p id="q-note" role="status"></p>
+    <ol id="q-list"></ol>
     <ol id="toc-list"></ol>
     <dl id="keys">
       <dt>click</dt><dd>turn the page you clicked</dd>
       <dt>drag</dt><dd>pull a corner across slowly</dd>
       <dt>&larr; &rarr;</dt><dd>turn a page</dd>
       <dt>C</dt><dd>contents</dd>
+      <dt>/</dt><dd>search</dd>
       <dt>T</dt><dd>day or night</dd>
       <dt>F</dt><dd>fullscreen</dd>
       <dt>Home End</dt><dd>cover, or the last page</dd>
@@ -531,6 +550,8 @@ body{
 <p>In October I made a second list. That one was not about what I wanted.</p>
 <blockquote><p>What I have understood!</p><p>Necessary things to do not forget.</p><cite>M.Q., 2023</cite></blockquote>
 <p>Do everything with optimism. Do not blame anyone, you are responsible for yourself. Try, fail, learn, and try again. Always stay a good, respectful, responsible person no matter what. There was even a formula: yourself 75 percent, connections 10, omens 5, university 5, behaviour 4, luck 1.</p>
+<p>Number eight is not mine. It is an old saying, and I still use it.</p>
+<blockquote><p>Everything will be ok in the end. If it is not ok, it is not the end.</p><cite>an old saying, number eight on the list</cite></blockquote>
 <p>The last line on it is number ten, and it is one word long. <em>Be.</em> I never finished the sentence.</p>
 <p>At the end of December 2026 I opened both lists again. Some of it made me cringe. Then I started counting. The switch to computer science happened. The first job happened. A startup happened. And you are holding the line between the house and the garden.</p>
 <p><strong>What it taught.</strong> <span class="slot">In your words. My draft, to argue with: the list was wrong about the order, the spelling and the size of almost everything, and it still worked, because its job was never to be a plan. Its job was to let the person who wrote it be recognised later by the person he turned into.</span></p>
@@ -855,7 +876,7 @@ body{
 <p><em>Everyone can read some motivational quotes and boost dopamine for a short period. But when you extract lessons from conversations with real people, it hits different.</em></p>
 <h3>M.Q., later lines</h3>
 <p>Not part of the source above. These came after the first nine chapters were written, from a Notion page of 2023 and from messages to myself in 2026. The spelling is fixed and some are translated. Nothing else is changed.</p>
-<ul><li>Do everything with optimism. Be happy. (2023)</li><li>Do not blame anyone, you are responsible for yourself. (2023)</li><li>Always stay a good, respectful, responsible person no matter what. (2023)</li><li>Stop trying to be understood. (2026)</li><li>If you do not believe in yourself, then how should others believe? (2026)</li><li>Your background is less important than what you want. (2026)</li><li>Show, do not tell. (2026)</li><li>I am not better than you, but nobody is better than me. (2026)</li><li>Live in the moment. (2026)</li><li>Do not force yourself. Come to love doing what interests you. (2026)</li><li>From an empty cup you cannot pour anything for anyone. (2026) ✦</li></ul>
+<ul><li>Do everything with optimism. Be happy. (2023)</li><li>Do not blame anyone, you are responsible for yourself. (2023)</li><li>Always stay a good, respectful, responsible person no matter what. (2023)</li><li>Everything will be ok in the end. If it is not ok, it is not the end. (an old saying, on my list since 2023)</li><li>Stop trying to be understood. (2026)</li><li>If you do not believe in yourself, then how should others believe? (2026)</li><li>Your background is less important than what you want. (2026)</li><li>Show, do not tell. (2026)</li><li>I am not better than you, but nobody is better than me. (2026)</li><li>Live in the moment. (2026)</li><li>Do not force yourself. Come to love doing what interests you. (2026)</li><li>From an empty cup you cannot pour anything for anyone. (2026) ✦</li></ul>
 </section>
 
 <section class="chapter" data-src="91-proofs.md">
@@ -893,7 +914,7 @@ var track=$('track'), fill=$('fill'), knob=$('knob');
 var tocEl=$('toc'), tocList=$('toc-list'), tocBtn=$('tocBtn');
 var board=$('board'), stkL=$('stkL'), stkR=$('stkR'), stkB=$('stkB'), contact=$('contact');
 
-var flip=null, mountEl=null, marks=[], W=0, H=0, PAD=0;
+var flip=null, mountEl=null, marks=[], blocks=[], W=0, H=0, PAD=0;
 var OVERHANG=7, MAXSTACK=21;
 var KEY='unfair-to-everyone:page';
 var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -980,6 +1001,15 @@ function paginate(){
   measure.textContent='';
   var wrapMap=new Map();
   var olDone=new Map();
+  // every block keeps its number through page breaks, so search can find it
+  blocks=[];
+  function tag(node){
+    node.dataset.b=blocks.length;
+    var text=node.textContent;
+    if(node.tagName==='BLOCKQUOTE') text=Array.prototype.map.call(node.children, function(c){ return c.textContent; }).join(' ');
+    blocks.push(text.replace(/\s+/g,' ').trim());
+    return node;
+  }
   function finished(node, chain){
     var owner=chain[chain.length-1];
     if(owner && owner.tagName==='OL' && node.tagName==='LI')
@@ -994,7 +1024,7 @@ function paginate(){
 
     if(display){
       Array.prototype.slice.call(section.cloneNode(true).children)
-        .forEach(function(n){ page.firstChild.appendChild(n); });
+        .forEach(function(n){ page.firstChild.appendChild(tag(n)); });
       return;
     }
 
@@ -1008,7 +1038,11 @@ function paginate(){
         page=newPage(''); measure.appendChild(page); pages.push(page);
         wrapMap=new Map();
       }
-      var queue=[atom.node.cloneNode(true)];
+      var queue=[tag(atom.node.cloneNode(true))];
+      // a name under a quote is found together with the quote, not alone
+      if(atom.node.tagName==='CITE' && atom.node.previousElementSibling){
+        blocks[blocks.length-2]+=' '+blocks[blocks.length-1]; blocks[blocks.length-1]='';
+      }
       while(queue.length){
         var node=queue.shift();
         var host=page.firstChild;
@@ -1173,8 +1207,110 @@ function buildToc(){
     li.appendChild(b); tocList.appendChild(li);
   });
 }
-function openToc(){ tocEl.classList.add('--open'); tocEl.setAttribute('aria-hidden','false'); }
-function closeToc(){ tocEl.classList.remove('--open'); tocEl.setAttribute('aria-hidden','true'); }
+function openToc(){ q.value=''; search(); showToc(); }
+function showToc(){ tocEl.inert=false; tocEl.classList.add('--open'); tocEl.setAttribute('aria-hidden','false'); }
+function closeToc(){ q.blur(); tocEl.inert=true; tocEl.classList.remove('--open'); tocEl.setAttribute('aria-hidden','true'); }
+function openFind(){ showToc(); q.focus({preventScroll:true}); q.select(); }
+
+/* Search. The browser's own find only sees the open spread, because every
+   other page is hidden, so this reads the blocks instead. A half remembered
+   line still has to land: words may come in any order, one letter may be
+   wrong, and when no line has every word the closest lines are shown. */
+var q=$('q'), qList=$('q-list'), qNote=$('q-note');
+var WORD=/[\p{L}\p{N}]+(?:['\u2019][\p{L}\p{N}]+)*|\u2726/gu;
+// the book writes "it is" and "do not"; people type "its" and "dont"
+var LONG={its:'it is', im:'i am', ive:'i have', thats:'that is', youre:'you are', theyre:'they are',
+  dont:'do not', doesnt:'does not', didnt:'did not', isnt:'is not', wasnt:'was not', wont:'will not',
+  cant:'cannot', couldnt:'could not', shouldnt:'should not', havent:'have not', okay:'ok'};
+function tokens(text){
+  return (text.match(WORD)||[]).map(function(w){ w=plain(w); return LONG.hasOwnProperty(w)?LONG[w]:w; }).join(' ').split(' ').filter(Boolean);
+}
+function plain(w){ return w.toLowerCase().replace(/['\u2019]/g,''); }
+function oneOff(a,b){                       // one letter wrong, missing, extra or swapped
+  var i=0, x=a.length, y=b.length;
+  if(Math.abs(x-y)>1) return false;
+  while(i<x && i<y && a[i]===b[i]) i++;
+  return a.slice(i+1)===b.slice(i+1) || a.slice(i+1)===b.slice(i) || a.slice(i)===b.slice(i+1) ||
+         (a[i]===b[i+1] && a[i+1]===b[i] && a.slice(i+2)===b.slice(i+2));
+}
+function same(want, word){
+  return want.length<3 ? word===want : word.indexOf(want)===0 || (want.length>3 && oneOff(want,word));
+}
+function find(text){
+  var typed=tokens(text), phrase=typed.join(' '), hits=[];
+  var want=typed.filter(function(w,i,a){ return a.indexOf(w)===i; });
+  if(!want.length) return {hits:hits, exact:true};
+  blocks.forEach(function(t,i){
+    var words=tokens(t);
+    var n=want.filter(function(w){ return words.some(function(x){ return same(w,x); }); }).length;
+    if(n) hits.push({b:i, n:n, whole:(' '+words.join(' ')).indexOf(' '+phrase)>=0, len:words.length});
+  });
+  var whole=hits.filter(function(h){ return h.whole; });
+  var all=hits.filter(function(h){ return h.n===want.length; });
+  if(whole.length || all.length){
+    all.sort(function(a,b){ return (b.whole-a.whole) || a.b-b.b; });
+    return {hits:all, want:want, exact:true};
+  }
+  // ponytail: ranked by how many words match, then the shorter line. Enough for one book.
+  hits=hits.filter(function(h){ return h.n>=2 && h.n>=want.length*0.6; });
+  hits.sort(function(a,b){ return b.n-a.n || a.len-b.len; });
+  return {hits:hits.slice(0,8), want:want, exact:false};
+}
+function snippet(host, text, want){
+  var hit=function(w){ return tokens(w).some(function(y){ return want.some(function(x){ return same(x,y); }); }); };
+  // matchAll keeps its own place; exec here would share it with tokens() and never end
+  var found=function(s){ return Array.from(s.matchAll(WORD)).filter(function(m){ return hit(m[0]); }); };
+  var seen=found(text), first=seen.length ? seen[0].index : -1;
+  var from = text.length>150 && first>60 ? text.indexOf(' ', first-50)+1 : 0;
+  var cut=text.slice(from, from+150);
+  if(from+150<text.length) cut=cut.replace(/\s\S*$/,'')+' \u2026';
+  if(from) cut='\u2026 '+cut;
+  var at=0;
+  found(cut).forEach(function(m){
+    host.appendChild(document.createTextNode(cut.slice(at,m.index)));
+    var b=document.createElement('b'); b.textContent=m[0]; host.appendChild(b);
+    at=m.index+m[0].length;
+  });
+  host.appendChild(document.createTextNode(cut.slice(at)));
+}
+function search(){
+  var text=q.value.trim(), r=find(text);
+  tocEl.classList.toggle('--searching', !!text);
+  qList.textContent='';
+  qNote.textContent = !text ? '' : !r.hits.length ? 'Nothing found. Try one or two words from the line.'
+    : r.exact ? r.hits.length+(r.hits.length===1?' place':' places')
+    : 'No line has all of these words. The closest ones:';
+  var pages=Array.prototype.slice.call(mountEl ? mountEl.querySelectorAll('.page') : []);
+  r.hits.forEach(function(h){
+    var parts=pages.filter(function(p){ return p.querySelector('[data-b="'+h.b+'"]'); });
+    if(!parts.length) return;
+    // a line broken over two pages opens on the page with more of the words
+    var best=parts[0], top=-1;
+    parts.forEach(function(p){
+      var ws=tokens(p.querySelector('[data-b="'+h.b+'"]').textContent);
+      var n=r.want.filter(function(w){ return ws.some(function(x){ return same(w,x); }); }).length;
+      if(n>top){ top=n; best=p; }
+    });
+    var page=pages.indexOf(best), chapter='';
+    marks.forEach(function(m){ if(m.page<=page) chapter=m.title; });
+    var li=document.createElement('li'), btn=document.createElement('button');
+    btn.innerHTML='<span class="n"></span><span class="t"><small></small></span>';
+    btn.querySelector('.n').textContent=page||'';
+    btn.querySelector('small').textContent=chapter||'Cover';
+    snippet(btn.querySelector('.t'), blocks[h.b], r.want);
+    btn.onclick=function(){
+      used(); closeToc();
+      mountEl.querySelectorAll('.--hit').forEach(function(e){ e.classList.remove('--hit'); });
+      mountEl.querySelectorAll('[data-b="'+h.b+'"]').forEach(function(e){ e.classList.add('--hit'); });
+      flip && flip.flip(page);
+    };
+    li.appendChild(btn); qList.appendChild(li);
+  });
+}
+q.oninput=search;
+q.onkeydown=function(e){
+  if(e.key==='Enter'){ var b=qList.querySelector('button'); if(b){ e.preventDefault(); b.click(); } }
+};
 
 /* ══ 5. mount ═════════════════════════════════════════════════════ */
 function mount(startAt){
@@ -1255,6 +1391,7 @@ function used(){ hint.classList.add('--gone'); }
 prev.onclick=function(){ used(); flip && flip.flipPrev(); };
 next.onclick=function(){ used(); flip && flip.flipNext(); };
 tocBtn.onclick=function(){ used(); tocEl.classList.contains('--open') ? closeToc() : openToc(); };
+$('findBtn').onclick=function(){ used(); openFind(); };
 tocEl.onclick=function(e){ if(e.target===tocEl) closeToc(); };
 
 $('fullBtn').onclick=function(){
@@ -1290,6 +1427,11 @@ track.onkeydown=function(e){
 addEventListener('keydown', function(e){
   if(!flip) return;
   if(e.key==='Escape'){ closeToc(); return; }
+  // The browser's find cannot see hidden pages. Pressed again inside the box, it is the browser's.
+  if((e.metaKey||e.ctrlKey) && !e.altKey && !e.shiftKey && e.key.toLowerCase()==='f' && e.target!==q){
+    e.preventDefault(); used(); openFind(); return;
+  }
+  if(e.target===q) return;
   if(e.metaKey||e.ctrlKey||e.altKey) return;
   var k=e.key.toLowerCase();
   if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){ e.preventDefault(); used(); flip.flipNext(); }
@@ -1297,6 +1439,7 @@ addEventListener('keydown', function(e){
   else if(e.key==='Home'){ e.preventDefault(); flip.flip(0); }
   else if(e.key==='End'){ e.preventDefault(); flip.flip(flip.getPageCount()-1); }
   else if(k==='c'){ used(); tocEl.classList.contains('--open') ? closeToc() : openToc(); }
+  else if(k==='/'){ e.preventDefault(); used(); openFind(); }
   else if(k==='t'){ $('themeBtn').click(); }
   else if(k==='f'){ $('fullBtn').click(); }
 });

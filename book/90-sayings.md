@@ -107,6 +107,7 @@ fixed and some are translated. Nothing else is changed.
 - Do everything with optimism. Be happy. (2023)
 - Do not blame anyone, you are responsible for yourself. (2023)
 - Always stay a good, respectful, responsible person no matter what. (2023)
+- Everything will be ok in the end. If it is not ok, it is not the end. (an old saying, on my list since 2023)
 - Stop trying to be understood. (2026)
 - If you do not believe in yourself, then how should others believe? (2026)
 - Your background is less important than what you want. (2026)
