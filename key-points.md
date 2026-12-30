@@ -25,8 +25,11 @@
     2022-24  Russia, the supermarket. Three summers
     2022-24  L.A., met in Russia, in one of those summers
     2024     I. Egoistic on purpose
+    2024     the failed interview, in See You Next Year
+    2024     two nights in September. Seven Hours Straight
     2025     AGENTS.inc, from June, in year three of five
     2025     сапожник без сапог. The cobbler with no boots
+    2025-26  The Quiet Months
     2026     Inkubasia. J., I. and F.
     2026     OmniLadders
     2026     Messages to myself, October to December
@@ -196,8 +199,8 @@ person who wrote it be recognised later by the person he turned into.⟩
 
 ### Three summers, ⟨2022, 2023 and 2024⟩
 
-Prep year, freshman year, sophomore year. Every summer, Russia, the same
-supermarket. ⟨Which city. What the work was, the hours, who else was there.⟩
+Prep year, freshman year, sophomore year. Every summer, Moscow, the same
+supermarket. ⟨What the work was, the hours, who else was there.⟩
 
 ⟨The years are worked out, not told, and worth one second of your attention.
 If the summer belonging to an academic year is the one at its end, the third
@@ -219,6 +222,18 @@ out to understand my situation better than I did.
 The year ended. I could not find work. I went back to the same supermarket.
 Then I did it a third time.
 
+Before the third one, I did try. One evening in the spring of 2024 I typed this.
+
+> went to interview but failed how to deal with this
+> — M.Q., to Google, 28 March 2024, 20:43
+
+Three minutes later I was thanking a stranger under his video for the advice.
+Then I put on a talk about a hundred days of rejection. I had one. From April
+to July I opened accounts on twelve job and training sites, and in the summer
+I was in the supermarket.
+
+⟨Which interview it was, who sat across from you, and what they said.⟩
+
 ⟨What the second arrival felt like, and the third. Whether he ever said
 anything about having been right.⟩
 
@@ -234,6 +249,9 @@ choose between.⟩
 
 I met L.A. in Russia, in one of those summers, and I stayed at her house.
 ⟨Which summer, and how you ended up under her roof.⟩
+
+She is not my grandmother by blood. For me she is more than a grandmother, a
+person I admire and love.
 
 She helped me understand the world. Why we should help each other, why it
 matters to live that way, and to help genuinely, without conditions on it.
@@ -268,6 +286,45 @@ which one of you was right.⟩
 already close to a saying, which usually means it has lost whatever made it
 true when he said it.⟩
 
+## Seven Hours Straight
+
+### 2024
+
+In January I found a video with a hundred programming problems in it and wrote
+under it that I had solved eighteen on the first day and was planning to finish
+all of them in five. Thirteen days later I was back under the same video, saying
+thanks. ⟨Did you finish all hundred? The record does not say.⟩
+
+In September there were two nights in a row. On the first one, between midnight
+and four in the morning, I opened 293 videos. ⟨Do you remember even one of them? Say so here, either way.⟩
+
+On the second night I opened a tutorial.
+
+> going to do this project tonight. lets see will i be able to do it or not
+> — M.Q., 20 September 2024, 01:52
+
+At half past six in the morning I was searching for the same error for the third
+time.
+
+> Damn 7 hours straight I didn't even sleep. On the half way, letttsss goooo
+> — M.Q., 20 September 2024, 08:31
+
+And the next evening, the result.
+
+> Donno couldnt do the project creation part but it was fun
+> — M.Q., 21 September 2024, 19:06
+
+Four days after that, under a completely different video, I wrote one more line.
+
+> Call me a stupid person if i will stop following my dream
+> — M.Q., 25 September 2024, 23:40
+
+The spelling is mine, and I am leaving it.
+
+**What it taught.** ⟨In your words. My draft, to argue with: both nights cost me
+the same sleep. One left nothing behind, and the other left a project that did
+not work, and only the second one is in this book.⟩
+
 ## Working Before Finishing
 
 ### 2025
@@ -279,6 +336,13 @@ same way and the fourth did not, and the difference was not luck arriving late,
 it was work that existed before June did.
 
 They helped me a lot, and I got better at it, and then better than that.
+
+In December, half a year in, I was under a video called *1 year, no job*. The
+last time I had been under a video like that, I was the one who needed it.
+
+> Hope anyone who is reading this and want to get the job - get the job;
+> Hopefully You gonna make it believe and try Your best
+> — M.Q., 7 December 2025, 22:51
 
 ⟨How that changed things. What it cost, what it bought, and whether it was a
 decision you made or something that happened and then was simply true.⟩
@@ -309,6 +373,28 @@ problem, which is why more reading never closes it.
 **What it taught.** More acting. ⟨Your words. This is the one chapter where
 the lesson is an instruction to yourself rather than something you noticed
 about the world, and it should sound like one.⟩
+
+## The Quiet Months
+
+### 2025 to 2026
+
+In February 2025 I opened 10,896 videos. It is about 389 a day. I did not know
+this number until the end of 2026, when I read my own history.
+
+Then it goes like this. June and July of 2025, when the job began: 103 in two
+months. From October to January: 17,863. February and March of 2026: 18. From
+April to August: 21,296. September: 7.
+
+I left twice, and I went back twice. I had already written a chapter about a
+supermarket where I did the same thing.
+
+⟨Did you stop on purpose in February and in September 2026? If not, this chapter
+has to say so, or come out. If yes: what did you do, and what brought you back?⟩
+
+Since October it is about fourteen a day.
+
+**What it taught.** ⟨In your words, and not yet. Fourteen a day for three months
+is a good sign and not a proof. The quiet months before it did not last.⟩
 
 ## Inkubasia
 
@@ -376,11 +462,11 @@ that the shouting is not going to work.
 At the end of December I wrote the answer out in full. I used to think that first I
 do everything for others, and then someday it will be my turn. Now I think it
 is the opposite. When I am happy myself I can make far more people happy. You
-cannot pour anything for anyone from an empty cup.
+cannot pour anything for anyone from an empty cup. ✦
 
 ⟨I. told you the same thing in 2024: help yourself first, and only then are you
 any use to anyone else. What did it take to go from hearing it to believing it?⟩
 
 **What it taught.** To live this life for real, and not to wait for some
-perfect moment for it. ⟨These are your own words from 29 December. Keep them,
+perfect moment for it. ✦ ⟨These are your own words from 29 December. Keep them,
 or say it better.⟩

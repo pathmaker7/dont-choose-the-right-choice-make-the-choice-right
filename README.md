@@ -117,10 +117,11 @@ carries a timeline ledger and the entry template in a comment at the top.
 
 | Part | State |
 |---|---|
-| Part One, The Life | **scaffolded.** 14 chapters, childhood to now, many gaps waiting on you |
-| Part Two, The Lessons | **written.** 9 chapters, built from 42 sayings collected from 13 people |
+| Part One, The Life | **scaffolded.** 16 chapters, childhood to now, many gaps waiting on you |
+| Part Two, The Lessons | **written.** 10 chapters, nine of them built from 42 sayings collected from 13 people |
 | The Sayings (appendix) | all 42, unedited, in the order they were written down, plus 11 later lines |
-| Part Three, The Open Ending | designed, not built. Interactive, LLM behind it |
+| The Proofs (appendix) | links and dates behind the dated lines in Part One |
+| Part Three, The Open Ending | its closing line is chosen, the rest is designed, not built. Interactive, LLM behind it |
 | The Workshop (`draft.html` only) | private drafts, stories, candidate sayings, a people roster, the sources |
 
 Part Two is written because the sayings were already written down. Part One
@@ -159,9 +160,8 @@ move a chapter, add a file to `book/` and put it in that list.
 
 - Part One. The chapters exist and the years mostly do not. Nine `⟨year⟩`
   marks in `key-points.md` are the shortest path to a real Part One.
-- Part Three: how many paths, what each represents, what the exercise is, and
-  what the one thing every path converges to actually is. That last one is
-  the real thesis of the book.
+- Part Three: how many paths, what each represents, and what the exercise is.
+  The one line every path converges to is chosen and printed there.
 
 Design notes for Part Three live in `Me/Book.md` in the private vault, not
 here.

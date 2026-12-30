@@ -4,7 +4,7 @@
 
 ## The Lessons
 
-*Nine chapters. Each one stands on its own.*
+*Ten chapters. Each one stands on its own.*
 
 Everyone can read motivational quotes and feel something for an hour. When
 you take a lesson out of a conversation with a real person, it lands

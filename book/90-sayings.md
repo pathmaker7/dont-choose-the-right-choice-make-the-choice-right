@@ -2,7 +2,7 @@
 
 ### Appendix
 
-Every line the nine chapters were built from, kept whole and unedited, in the
+Every line the first nine chapters were built from, kept whole and unedited, in the
 order they were first written down. Nine chapters is an interpretation. This
 is the source.
 
@@ -100,7 +100,7 @@ hits different.*
 
 ### M.Q., later lines
 
-Not part of the source above. These came after the nine chapters were written,
+Not part of the source above. These came after the first nine chapters were written,
 from a Notion page of 2023 and from messages to myself in 2026. The spelling is
 fixed and some are translated. Nothing else is changed.
 
@@ -114,4 +114,4 @@ fixed and some are translated. Nothing else is changed.
 - I am not better than you, but nobody is better than me. (2026)
 - Live in the moment. (2026)
 - Do not force yourself. Come to love doing what interests you. (2026)
-- From an empty cup you cannot pour anything for anyone. (2026)
+- From an empty cup you cannot pour anything for anyone. (2026) ✦
