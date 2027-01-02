@@ -115,4 +115,10 @@ fixed and some are translated. Nothing else is changed.
 - I am not better than you, but nobody is better than me. (2026)
 - Live in the moment. (2026)
 - Do not force yourself. Come to love doing what interests you. (2026)
+- If one event can change your ambition, you did not deserve it. Make it no matter what. (2026)
+- It is you and you. Do it for yourself, for your family, for your morals. (2026)
+- Show who you are, tell it once, then just be yourself. (2026)
+- Give yourself to people, so you do not forget who you are. (2026)
+- How to answer: the answer is x, y, z. Then x, then y, then z. (2026)
+- Larp plus confidence equals success. (2026)
 - From an empty cup you cannot pour anything for anyone. (2026) ✦
